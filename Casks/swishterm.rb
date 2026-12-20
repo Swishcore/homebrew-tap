@@ -12,7 +12,7 @@ cask "swishterm" do
 
   # The app checks a signed manifest and updates itself (G-D10).
   auto_updates true
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "Swishterm.app"
 
