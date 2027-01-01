@@ -2,8 +2,8 @@
 # version, the DMG's SHA-256 and its URL). It goes to Swishcore's tap as a pull request
 # (docs/RELEASE.md); nothing here publishes it.
 cask "swishterm" do
-  version "1.0.5"
-  sha256 "9b76a338993c77afddd1c48ca9b28223cef8cf7e7e18a8b9f7b9f68564a791ec"
+  version "1.0.6"
+  sha256 "841fe3e83023dbea720981f246b9d6f0cbafbf435e7e9b485694c975aca670ab"
 
   url "https://swishterm.com/releases/macos/#{version}/Swishterm-#{version}.dmg"
   name "Swishterm"
